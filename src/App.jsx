@@ -692,7 +692,7 @@ export default function App() {
               {/* PHP & Modern Laravel */}
               <div>
                 <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">PHP 8.2+ / LARAVEL 11/12</span>
+                  <span className="font-bold text-white tracking-wide">PHP 8.2+ / LARAVEL / WORDPRESS</span>
                   <span className="text-[#00f59b] font-semibold">92%</span>
                 </div>
                 <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
@@ -714,7 +714,7 @@ export default function App() {
               {/* REST APIs & Webhooks */}
               <div>
                 <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">RESTFUL API / WEBHOOKS &amp; HMAC</span>
+                  <span className="font-bold text-white tracking-wide">REST APIs / WEBSOCKETS / HMAC</span>
                   <span className="text-[#00f59b] font-semibold">85%</span>
                 </div>
                 <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
@@ -725,7 +725,7 @@ export default function App() {
               {/* NoSQL & Cloud DB (MongoDB, Supabase) */}
               <div>
                 <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">MONGODB / SUPABASE</span>
+                  <span className="font-bold text-white tracking-wide">REDIS / MONGODB / SUPABASE</span>
                   <span className="text-[#00f59b] font-semibold">80%</span>
                 </div>
                 <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
@@ -763,7 +763,7 @@ export default function App() {
               {/* Linux, Bash & Git Workflow */}
               <div>
                 <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">LINUX / BASH &amp; GIT DEV-OPS</span>
+                  <span className="font-bold text-white tracking-wide">LINUX / NGINX / DOCKER / BASH</span>
                   <span className="text-[#00f59b] font-semibold">84%</span>
                 </div>
                 <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
@@ -774,7 +774,7 @@ export default function App() {
               {/* React & Admin UI (Filament, Tailwind) */}
               <div>
                 <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">REACT / FILAMENT / TAILWIND</span>
+                  <span className="font-bold text-white tracking-wide">FLUTTER / KOTLIN / REACT / TAILWIND</span>
                   <span className="text-[#00f59b] font-semibold">75%</span>
                 </div>
                 <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
