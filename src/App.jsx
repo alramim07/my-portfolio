@@ -679,111 +679,29 @@ export default function App() {
             <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">Skills</h2>
             <div className="w-16 h-1 bg-[#00f59b] rounded-full mb-6"></div>
             <p className="text-[#8892b0] text-base md:text-lg max-w-3xl leading-relaxed">
-              Quantitative proficiency scores evaluated across 30+ production repositories, microservices, and architectural implementations.
+              Core backend technologies, databases, API protocols, and infrastructure tools used across production systems.
             </p>
           </div>
 
-          {/* 2-Column Progress Meter Grid matching iPortfolio */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
-            
-            {/* Left Column */}
-            <div className="space-y-6">
-              
-              {/* PHP & Modern Laravel */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">PHP 8.2+ / LARAVEL / WORDPRESS</span>
-                  <span className="text-[#00f59b] font-semibold">92%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '92%' }}></div>
-                </div>
+          {/* 2-Column Clean Dot List */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-5">
+            {[
+              'PHP 8.2+ / LARAVEL / WORDPRESS',
+              'RBAC / SANCTUM / JWT SECURITY',
+              'MYSQL / POSTGRESQL / SCHEMA DESIGN',
+              'JAVASCRIPT / NODE.JS / EXPRESS',
+              'REST APIs / WEBSOCKETS / HMAC',
+              'LINUX / NGINX / DOCKER / BASH',
+              'REDIS / MONGODB / SUPABASE',
+              'FLUTTER / KOTLIN / REACT / TAILWIND'
+            ].map((skill, idx) => (
+              <div key={idx} className="flex items-center gap-3.5 py-1.5 group">
+                <span className="w-2 h-2 rounded-full bg-[#00f59b] shadow-[0_0_8px_#00f59b] flex-none group-hover:scale-125 transition-transform"></span>
+                <span className="font-mono text-sm md:text-base font-semibold tracking-wide text-[#00d8f6] group-hover:text-white transition-colors">
+                  {skill}
+                </span>
               </div>
-
-              {/* Relational Databases (MySQL / PostgreSQL) */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">MYSQL / POSTGRESQL / SCHEMA DESIGN</span>
-                  <span className="text-[#00f59b] font-semibold">88%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '88%' }}></div>
-                </div>
-              </div>
-
-              {/* REST APIs & Webhooks */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">REST APIs / WEBSOCKETS / HMAC</span>
-                  <span className="text-[#00f59b] font-semibold">85%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '85%' }}></div>
-                </div>
-              </div>
-
-              {/* NoSQL & Cloud DB (MongoDB, Supabase) */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">REDIS / MONGODB / SUPABASE</span>
-                  <span className="text-[#00f59b] font-semibold">80%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '80%' }}></div>
-                </div>
-              </div>
-
-            </div>
-
-            {/* Right Column */}
-            <div className="space-y-6">
-              
-              {/* Security & Authentication */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">RBAC / SANCTUM / JWT SECURITY</span>
-                  <span className="text-[#00f59b] font-semibold">86%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '86%' }}></div>
-                </div>
-              </div>
-
-              {/* JavaScript & Node.js Runtime */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">JAVASCRIPT / NODE.JS / EXPRESS</span>
-                  <span className="text-[#00f59b] font-semibold">82%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '82%' }}></div>
-                </div>
-              </div>
-
-              {/* Linux, Bash & Git Workflow */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">LINUX / NGINX / DOCKER / BASH</span>
-                  <span className="text-[#00f59b] font-semibold">84%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '84%' }}></div>
-                </div>
-              </div>
-
-              {/* React & Admin UI (Filament, Tailwind) */}
-              <div>
-                <div className="flex justify-between items-center mb-2 font-mono text-sm">
-                  <span className="font-bold text-white tracking-wide">FLUTTER / KOTLIN / REACT / TAILWIND</span>
-                  <span className="text-[#00f59b] font-semibold">75%</span>
-                </div>
-                <div className="w-full h-2.5 bg-[#141923] rounded-full overflow-hidden p-0.5 border border-white/5">
-                  <div className="h-full bg-gradient-to-r from-[#00d8f6] to-[#00f59b] rounded-full shadow-[0_0_12px_rgba(0,245,155,0.4)] transition-all duration-1000" style={{ width: '75%' }}></div>
-                </div>
-              </div>
-
-            </div>
-
+            ))}
           </div>
 
         </div>
